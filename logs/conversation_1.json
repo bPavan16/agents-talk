@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "topic": "The future of AI in healthcare",
+  "start_time": "2026-06-27T14:12:00.012376",
+  "end_time": "2026-06-27T14:12:19.653928",
+  "total_rounds": 2,
+  "total_tokens": 0,
+  "total_latency": 0,
+  "messages": [],
+  "final_report": ""
+}
