@@ -128,10 +128,15 @@ class GeminiLLM(BaseLLM):
                 )
             )
 
+        # thinking_budget=0 disables thinking mode on Gemini 2.5+ models.
+        # Without this, thinking tokens consume most of max_output_tokens, leaving
+        # only a handful of tokens for the actual reply (visible truncation).
+        # Non-thinking models silently ignore this field.
         config = types.GenerateContentConfig(
             system_instruction=system_prompt,
             temperature=temperature,
             max_output_tokens=max_tokens,
+            thinking_config=types.ThinkingConfig(thinking_budget=0),
         )
 
         start = time.time()

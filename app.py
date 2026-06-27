@@ -1,3 +1,4 @@
+import html as _html
 import sqlite3
 import sys
 from pathlib import Path
@@ -119,7 +120,7 @@ def agent_card_html(msg: dict) -> str:
     name  = msg["sender"].capitalize()
     meta  = (f"model: {msg['model']} &nbsp;·&nbsp; "
              f"{msg['total_tokens']} tokens &nbsp;·&nbsp; {msg['latency']:.2f}s")
-    body  = msg["content"].replace("\n", "<br>")
+    body  = _html.escape(msg["content"]).replace("\n", "<br>")
     return (
         f'<div class="agent-card" style="border-color:{color};">'
         f'  <div class="agent-name" style="color:{color};">{icon} {name}</div>'
