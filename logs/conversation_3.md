@@ -1,4 +1,4 @@
-# Agents Talk — Conversation #3
+# Agents Talk - Conversation #3
 
 **Topic:** The future of AI in Software Engineering
 **Date:** 2026-06-27 14:26:41 UTC
@@ -19,12 +19,12 @@ To ground our discussion on the future of AI in software engineering, we must fi
 ### Writer
 *Model: gemini-3.5-flash | Tokens: 966 | Latency: 5.535s*
 
-To understand where AI is taking software engineering, we must first examine where it has already anchored us. Current empirical data—most notably from GitHub—demonstrates that
+To understand where AI is taking software engineering, we must first examine where it has already anchored us. Current empirical data-most notably from GitHub-demonstrates that
 
 ### Debater
 *Model: gemini-3.5-flash | Tokens: 996 | Latency: 4.74s*
 
-Both the researcher and the writer fall into the same trap: treating GitHub's "empirical data" as an objective gospel. Let’s be clear—GitHub
+Both the researcher and the writer fall into the same trap: treating GitHub's "empirical data" as an objective gospel. Let’s be clear-GitHub
 
 ### Philosopher
 *Model: gemini-3.5-flash | Tokens: 1042 | Latency: 5.163s*

@@ -66,7 +66,7 @@ def print_message(message: Message) -> None:
 
 def print_moderator_report(report: str) -> None:
     console.print()
-    console.rule("[bold blue]FINAL REPORT — MODERATOR[/bold blue]", style="blue")
+    console.rule("[bold blue]FINAL REPORT - MODERATOR[/bold blue]", style="blue")
     console.print()
     console.print(Panel(Markdown(report), border_style="blue", padding=(1, 2)))
     console.print()

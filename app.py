@@ -171,7 +171,7 @@ with st.sidebar:
         st.caption("No conversations yet.")
     else:
         for conv in conversations:
-            label = f"#{conv['id']} — {conv['topic'][:35]}{'…' if len(conv['topic']) > 35 else ''}"
+            label = f"#{conv['id']} - {conv['topic'][:35]}{'…' if len(conv['topic']) > 35 else ''}"
             is_active = (
                 st.session_state.mode == "viewing"
                 and st.session_state.selected_conv_id == conv["id"]
@@ -187,19 +187,19 @@ with st.sidebar:
                 st.session_state.selected_conv_id = conv["id"]
                 st.rerun()
 
-# ── main area — welcome ───────────────────────────────────────────────────────
+# ── main area - welcome ───────────────────────────────────────────────────────
 
 if st.session_state.mode == "welcome":
     st.markdown("# Welcome to Agents Talk")
     st.markdown(
         "Enter a topic in the sidebar and click **Start Discussion** to watch "
-        "five AI agents debate, research, write, philosophize, and explore — "
+        "five AI agents debate, research, write, philosophize, and explore - "
         "then read the moderator's final synthesis.\n\n"
         "Past conversations appear in the sidebar once you've run a discussion."
     )
     st.info("💡 Make sure `GEMINI_API_KEY` and `OPENAI_API_KEY` are set in `.env` before starting.")
 
-# ── main area — running ───────────────────────────────────────────────────────
+# ── main area - running ───────────────────────────────────────────────────────
 
 elif st.session_state.mode == "running":
     topic  = st.session_state.pending_topic
@@ -209,7 +209,7 @@ elif st.session_state.mode == "running":
     st.caption(f"Running {rounds} round(s) · 5 agents")
     st.divider()
 
-    # Live output area — each agent card is appended here as it arrives
+    # Live output area - each agent card is appended here as it arrives
     live_container = st.container()
     status_box = st.status("Discussion in progress…", expanded=False)
 
@@ -234,7 +234,7 @@ elif st.session_state.mode == "running":
             "latency":      message.latency,
         })
 
-    # Run the discussion (blocking — callbacks stream output above)
+    # Run the discussion (blocking - callbacks stream output above)
     try:
         from agents.config import load_config
         from conversation.manager import ConversationManager
@@ -247,7 +247,7 @@ elif st.session_state.mode == "running":
         # Show the moderator report inline
         if state.final_report:
             live_container.markdown("---")
-            live_container.markdown("## ⚖️ Moderator — Final Report")
+            live_container.markdown("## ⚖️ Moderator - Final Report")
             live_container.markdown(state.final_report)
 
         status_box.update(label="Discussion complete ✅", state="complete", expanded=False)
@@ -265,7 +265,7 @@ elif st.session_state.mode == "running":
         st.error(f"Discussion failed: {exc}")
         st.session_state.mode = "welcome"
 
-# ── main area — viewing ───────────────────────────────────────────────────────
+# ── main area - viewing ───────────────────────────────────────────────────────
 
 elif st.session_state.mode == "viewing":
     conv_id = st.session_state.selected_conv_id
@@ -378,7 +378,7 @@ elif st.session_state.mode == "viewing":
         st.divider()
         st.markdown("### All Messages")
         rows = [{
-            "Round":             m["round_number"] if m["round_number"] > 0 else "—",
+            "Round":             m["round_number"] if m["round_number"] > 0 else "-",
             "Agent":             m["sender"],
             "Provider":          m["provider"],
             "Model":             m["model"],

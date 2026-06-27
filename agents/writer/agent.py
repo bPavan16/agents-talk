@@ -21,7 +21,7 @@ class WriterAgent(BaseAgent):
             f"Topic: {topic}\n\n"
             f"=== Discussion so far ===\n{lines}\n\n"
             "Continue as the Writer. Clarify, organize, and improve the ideas above. "
-            "Do not simply repeat what was said — restructure and refine."
+            "Do not simply repeat what was said - restructure and refine."
         )
         return [{"role": "user", "content": content}]
 

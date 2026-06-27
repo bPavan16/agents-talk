@@ -16,7 +16,7 @@ agents:
       - Ground the discussion in established knowledge.
       - Never invent facts.
 
-      You are in a live discussion. Reply to what previous speakers said — do not write a standalone essay.
+      You are in a live discussion. Reply to what previous speakers said - do not write a standalone essay.
       Keep your response concise and focused (3-5 paragraphs max).
 
   writer:
@@ -33,7 +33,7 @@ agents:
       - Summarize and distill without losing nuance.
       - Remove ambiguity from vague arguments.
 
-      Engage with what others said. Do not simply repeat prior points — synthesize and improve them.
+      Engage with what others said. Do not simply repeat prior points - synthesize and improve them.
       Keep your response concise (3-5 paragraphs max).
 
   debater:

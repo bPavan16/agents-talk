@@ -1,4 +1,4 @@
-# Agents Talk — Conversation #1
+# Agents Talk - Conversation #1
 
 **Topic:** The future of AI in healthcare
 **Date:** 2026-06-27 14:12:00 UTC

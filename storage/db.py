@@ -83,7 +83,7 @@ class Storage:
     def _export_markdown(self, state: ConversationState, conv_id: int) -> None:
         out = Path(f"logs/conversation_{conv_id}.md")
         lines = [
-            f"# Agents Talk — Conversation #{conv_id}",
+            f"# Agents Talk - Conversation #{conv_id}",
             f"\n**Topic:** {state.topic}",
             f"**Date:** {state.start_time.strftime('%Y-%m-%d %H:%M:%S UTC')}",
             f"**Rounds:** {state.total_rounds}",
@@ -105,7 +105,7 @@ class Storage:
 
         if state.final_report:
             lines.append("\n---\n")
-            lines.append("# Final Report — Moderator\n")
+            lines.append("# Final Report - Moderator\n")
             lines.append(state.final_report)
 
         out.write_text("\n".join(lines), encoding="utf-8")

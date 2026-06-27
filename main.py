@@ -21,7 +21,7 @@ def main(
     topic: str = typer.Argument(None, help="Discussion topic"),
     rounds: int = typer.Option(None, "--rounds", "-r", help="Number of discussion rounds"),
 ) -> None:
-    """Agents Talk — start a multi-agent AI discussion."""
+    """Agents Talk - start a multi-agent AI discussion."""
     print_welcome()
 
     if topic is None:
